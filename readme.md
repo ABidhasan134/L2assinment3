@@ -1,3 +1,19 @@
+Vehicle Booking Management System (SQL)
+Project Overview
+
+This project is a Vehicle Booking Management System built using SQL (PostgreSQL).
+It manages users, vehicles, and bookings, allowing efficient tracking of vehicle availability, customer bookings, and rental status.
+
+The database demonstrates practical usage of:
+
+Table creation with constraints
+
+Foreign key relationships
+
+Data insertion
+
+SQL queries using SELECT, WHERE, JOIN, GROUP BY, HAVING, and COUNT
+
 Entity Relationship (ER) Diagram
 ER Diagram Overview
 
