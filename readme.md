@@ -1,4 +1,5 @@
-Vehicle Booking Management System (SQL)
+            Vehicle Booking Management System (SQL)
+
 Project Overview
 
 This project is a Vehicle Booking Management System built using SQL (PostgreSQL).
@@ -53,21 +54,26 @@ status
 Relationships
 
 Users → Bookings
-
 One user can make many bookings
-
 Relationship: One-to-Many (1:N)
 
 Vehicles → Bookings
-
 One vehicle can be booked many times
-
 Relationship: One-to-Many (1:N)
 
 Bookings
-
 Acts as a junction entity connecting Users and Vehicles
 
 Technologies Used
 PostgreSQL
 SQL (DDL & DML)
+
+Learning Outcomes
+
+Database normalization
+Relationship handling using foreign keys
+Filtering and aggregation using SQL
+Writing real-world rental system queries
+
+Author
+Raisul Islam
